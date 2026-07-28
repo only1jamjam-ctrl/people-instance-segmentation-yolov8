@@ -1,0 +1,28 @@
+# Virtual environment
+seg-env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Training outputs
+runs/
+*.cache
+
+# Large datasets
+dataset/
+data/
+
+# Model weights
+*.pth
+
+# Generated outputs
+outputs/
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
